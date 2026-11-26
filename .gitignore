@@ -1,0 +1,14 @@
+# This public repository contains only approved showcase documents and media.
+# The Unity source project belongs in a different, private repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/MEDIA.md
+!/media/
+/media/*
+!/media/aircraft-preview.png
+!/media/aircraft-top-view.png
+!/media/control-surface-preview.png
+!/media/kism-development-photo.png

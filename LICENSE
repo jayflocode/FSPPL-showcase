@@ -1,0 +1,81 @@
+FSPPL SHOWCASE — RESTRICTED VIEWING LICENSE AND RIGHTS NOTICE
+
+Copyright (c) 2026 Jayson. All rights reserved.
+
+1. Scope
+
+These terms apply only to the original text, documentation, photographs,
+renders, and other showcase materials in this repository, to the extent that
+Jayson owns the applicable rights (the "Showcase Materials"). This is a
+portfolio and development showcase. It is not an open-source software release.
+
+The simulator's source code, object code, Unity project, editable models,
+aircraft data, test tools, and other underlying project materials are not
+provided here. No license to obtain, access, use, reproduce, distribute, or
+create derivatives of the private simulator implementation is granted by this
+showcase publication.
+
+2. Limited viewing permission
+
+You may view the Showcase Materials as displayed on GitHub for personal,
+noncommercial informational evaluation. Incidental technical copies needed
+for ordinary browser viewing are permitted. No other copyright permission is
+granted except as expressly stated below or separately authorized in writing
+by the applicable rights holder.
+
+3. Commercial use prohibited
+
+Without prior written permission, you may not sell, license, rent, monetize,
+commercially redistribute, or otherwise commercially exploit the Showcase
+Materials. This includes incorporating them into a commercial product,
+service, paid publication, course, promotional campaign, advertisement, or
+other revenue-generating offering.
+
+4. Other reuse reserved
+
+No permission is granted to republish, redistribute, adapt, modify,
+incorporate into another project, or create derivative works from the
+Showcase Materials beyond the limited viewing permission and the exceptions
+below. No permission is granted for reuse in datasets or model training.
+Copyright and ownership notices must not be removed or misrepresented.
+
+The publication of screenshots or descriptions does not grant a license to
+the underlying simulator, depicted editable assets, branding, or source code.
+Public availability does not imply permission for reuse.
+
+5. GitHub platform rights and legal exceptions
+
+These terms do not override rights expressly granted to GitHub or its users
+by the applicable GitHub Terms of Service, including the ability to view and
+fork a public repository through GitHub's service. Such platform permissions
+do not create a separate commercial-use license under these terms.
+
+Nothing in this notice restricts fair use, fair dealing, other applicable
+statutory exceptions, or rights that cannot lawfully be restricted. These
+terms do not assert copyright in unprotectable facts, ideas, or independently
+created work.
+
+6. Third-party materials and previous grants
+
+Third-party trademarks, software, models, and other depicted content remain
+subject to their owners' rights and applicable licenses. No ownership of, or
+new permission to reuse, those third-party materials is asserted here.
+
+These terms do not revoke or alter rights previously granted under another
+license, including any earlier MIT-licensed distribution. They do not
+retroactively change the terms of copies already lawfully obtained.
+
+7. Permission requests
+
+Any additional permission requires a separate written grant from the relevant
+rights holder identifying the permitted material, purpose, and scope.
+Contact Jayson through https://github.com/jayflocode for inquiries. Silence,
+public access, or a GitHub interaction alone is not a permission grant.
+
+8. No warranty
+
+The Showcase Materials are provided "AS IS" without warranties to the extent
+permitted by law. Development descriptions and test results are limited to
+the conditions stated and may change. They are not an offer of source-code
+access, a simulator release, a warranty of aircraft fidelity, or a statement
+of approval for real-world flight training or operational navigation.
