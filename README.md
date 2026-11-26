@@ -11,7 +11,7 @@ in a schematic Kissimmee Gateway Airport (KISM) environment.
 
 **Project and repository owner: Jayson Flores / [jayflocode](https://github.com/jayflocode).**
 Jayson Flores is the sole owner and maintainer of FSPPL and this showcase
-repository, and a pilot and software developer responsible for simulator
+repository, and a student pilot and software developer responsible for simulator
 design, engineering, and pilot evaluation, with AI-assisted engineering support.
 All rights are reserved in the original FSPPL and showcase materials.
 Third-party software, assets, and trademarks remain the property of their
@@ -21,6 +21,18 @@ respective owners.
 
 *An actual Unity development render of the current aircraft appearance.
 This isolated visual preview is not a flight-performance test.*
+
+## About the creator
+
+I'm **Jayson Flores**, a student pilot and software developer with a background
+in Java and C#. FSPPL brings together my interests in aviation and software
+development, with the goal of building a simulator whose aircraft behavior I
+can understand, explain, and improve.
+
+My flying experience and the principles I'm learning help shape the project,
+from sight pictures and control response to trim and aircraft performance.
+I combine those observations with engineering references and recorded tests
+to guide development.
 
 ## Source code and availability
 
