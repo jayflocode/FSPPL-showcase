@@ -9,9 +9,13 @@ explainable aircraft behavior, useful pilot sight pictures, and flight-test
 evidence. The current aircraft configuration represents a Cessna 172N, operating
 in a schematic Kissimmee Gateway Airport (KISM) environment.
 
-Development is led by **Jayson / [jayflocode](https://github.com/jayflocode)**,
-a pilot and software developer working across simulator design, engineering,
-and pilot evaluation, with AI-assisted engineering support.
+**Project and repository owner: Jayson Flores / [jayflocode](https://github.com/jayflocode).**
+Jayson Flores is the sole owner and maintainer of FSPPL and this showcase
+repository, and a pilot and software developer responsible for simulator
+design, engineering, and pilot evaluation, with AI-assisted engineering support.
+All rights are reserved in the original FSPPL and showcase materials.
+Third-party software, assets, and trademarks remain the property of their
+respective owners.
 
 ![FSPPL aircraft appearance preview, showing the white, navy, and gold Cessna model](media/aircraft-preview.png)
 
@@ -164,7 +168,7 @@ in progress.
 
 ## Rights and permission requests
 
-Copyright (c) 2026 Jayson. **All rights reserved in original showcase materials.**
+Copyright (c) 2026 Jayson Flores. **All rights reserved in original showcase materials.**
 
 The [license and rights notice](LICENSE) provides limited viewing permission
 for evaluating this showcase. Commercial exploitation, redistribution,
